@@ -1,0 +1,25 @@
+# Unreal build artifacts
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Keep Whisper models under Saved
+!Saved/Whisper/Models/**
+
+# Plugin build artifacts (keep prebuilt libs)
+/Plugins/**/Binaries/
+/Plugins/**/Intermediate/
+/Plugins/**/whisper.cpp/build/
+/Plugins/**/whisper.cpp/**/CMakeFiles/
+/Plugins/**/whisper.cpp/**/CMakeCache.txt
+/Plugins/**/whisper.cpp/**/Makefile
+/Plugins/**/whisper.cpp/**/cmake_install.cmake
+
+# macOS
+.DS_Store
+
+# Misc tool outputs
+*.response
+*.d
+*.log

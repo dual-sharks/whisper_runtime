@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/kerimtricic/Documents/Unreal Projects/MyProject/Plugins/WhisperRuntime/Source/ThirdParty/whispercpp/build/cmake_install.cmake",
+		"/Users/kerimtricic/Documents/Unreal Projects/MyProject/Plugins/WhisperRuntime/Source/ThirdParty/whispercpp/build/ggml/cmake_install.cmake",
+		"/Users/kerimtricic/Documents/Unreal Projects/MyProject/Plugins/WhisperRuntime/Source/ThirdParty/whispercpp/build/ggml/src/cmake_install.cmake",
+		"/Users/kerimtricic/Documents/Unreal Projects/MyProject/Plugins/WhisperRuntime/Source/ThirdParty/whispercpp/build/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/Users/kerimtricic/Documents/Unreal Projects/MyProject/Plugins/WhisperRuntime/Source/ThirdParty/whispercpp/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
